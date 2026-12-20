@@ -46,6 +46,21 @@ fin
 
 La sintaxis anterior es una propuesta inicial y podrá evolucionar junto con la especificación del lenguaje.
 
+## Estado de la primera implementación
+
+El repositorio ya contiene un proyecto Gradle con el módulo Android `app` y el módulo Kotlin/JVM `solrac-compiler`. La pantalla inicial permite editar un programa de ejemplo y solicitar su traducción a Kotlin.
+
+El subconjunto experimental actual reconoce `aplicacion`, `variable`, `funcion iniciar`, `mostrar` y `fin`. Las expresiones y valores todavía utilizan sintaxis Kotlin. Esta versión genera un fragmento Kotlin de demostración: **todavía no genera proyectos Android completos ni APK/AAB**.
+
+## Abrir el proyecto
+
+1. Clona este repositorio completo en CodeAssist.
+2. Abre como proyecto la carpeta raíz, donde está `settings.gradle.kts`.
+3. Permite la sincronización de Gradle.
+4. Ejecuta la configuración `app` en un dispositivo compatible.
+
+Requisitos de esta configuración inicial: JDK 17, Android SDK 35 y Android Gradle Plugin 8.7.3. Si CodeAssist no admite esa versión de Gradle/AGP, habrá que adaptar la configuración a la versión disponible en el IDE.
+
 ## Tecnologías previstas
 
 - Kotlin
